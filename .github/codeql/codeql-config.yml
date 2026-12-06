@@ -1,0 +1,5 @@
+# CodeQL reads the program, not its tests. The tests' fake downloads pick an answer by a word in the address
+# ("eia.gov" in url), which looks like unsafe URL checking, and none of them runs in llmledger itself.
+paths-ignore:
+  - tests
+  - mcp/tests
