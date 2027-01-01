@@ -17,7 +17,7 @@ classifiers = [
     "Intended Audience :: Developers",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
-dependencies = ["fastmcp==4.1.8"]
+dependencies = ["fastmcp==4.2.12"]
 
 [project.scripts]
 llmledger-mcp = "llmledger_mcp.server:main"
